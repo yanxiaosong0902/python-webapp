@@ -1,0 +1,22 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #182333;
+  background: #f1f5f9;
+}
+
+body { margin: 0; }
+main { max-width: 40rem; margin: 14vh auto 0; padding: 0 1.5rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0; }
+.eyebrow { color: #365e93; font-size: .8rem; font-weight: 700; letter-spacing: .14em; }
+.status {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #d7e1ef;
+  border-radius: .75rem;
+  background: white;
+}
+[data-status="online"] { color: #166534; }
+[data-status="offline"] { color: #a32929; }
